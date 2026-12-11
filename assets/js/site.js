@@ -81,13 +81,8 @@
       '<li><a href="https://lantern.theguidedpathwayfoundation.com" target="_blank" rel="noopener">Lantern Resource Hub</a></li>' +
       '<li><a href="donate.html">Donate</a></li>' +
       "</ul></div>" +
-      "<div><h4>Stay in the light</h4>" +
-      "<p>Get occasional updates on new resources, events, and community distributions. No spam, ever.</p>" +
-      '<form class="newsletter" data-newsletter>' +
-      '<input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>' +
-      '<button class="btn btn-gold" type="submit">Join</button>' +
-      "</form>" +
-      '<p class="form-note" style="color:#a9a290">Cape Coral, Florida and Las Vegas, Nevada<br>' +
+      "<div><h4>Contact</h4>" +
+      '<p style="color:#a9a290">Cape Coral, Florida and Las Vegas, Nevada<br>' +
       '<a href="mailto:info@theguidedpathwayfoundation.com">info@theguidedpathwayfoundation.com</a></p>' +
       "</div>" +
       "</div>" +
