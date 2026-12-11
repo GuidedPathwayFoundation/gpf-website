@@ -94,6 +94,7 @@ section.block { padding: 4.4rem 0; }
 .main-nav .sub a { padding-left: 1.1rem; font-weight: 500; font-size: 0.96rem; }
 .header-cta { display: none; }
 .dropdown { position: relative; }
+.dropdown-panel { display: none; }
 
 @media (min-width: 1020px) {
   .nav-toggle { display: none; }
@@ -221,7 +222,7 @@ details.acc .acc-body { padding: 0 1.3rem 1.3rem; color: var(--ink-soft); }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy-deep); color: #d9d3c0; margin-top: 4rem; }
 .footer-grid { display: grid; gap: 2.2rem; padding: 3.2rem 0 2rem; grid-template-columns: 1fr; }
-@media (min-width: 900px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; } }
+@media (min-width: 900px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
 .site-footer h4 { color: #fff; font-size: 1rem; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1rem; }
 .site-footer a { color: #d9d3c0; text-decoration: none; }
 .site-footer a:hover { color: var(--gold-soft); text-decoration: underline; }
@@ -259,6 +260,9 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; top: 0.45rem
 .partner-row { display: flex; flex-wrap: wrap; gap: 1.4rem; align-items: center; justify-content: center; }
 .partner-chip { background: #fff; border: 1px solid rgba(194,148,69,.25); border-radius: 999px; padding: 0.8rem 1.6rem; font-family: var(--font-display); font-weight: 700; color: var(--navy); box-shadow: var(--shadow); text-decoration: none; display: inline-flex; align-items: center; gap: 0.6rem; min-height: 58px; }
 .partner-chip img { height: 26px; width: auto; }
+.sponsor-names { display: grid; grid-template-columns: 1fr; gap: 0 2.5rem; max-width: 44rem; margin: 1.4rem auto 0; font-family: var(--font-display); font-weight: 600; color: var(--navy); font-size: 1.05rem; }
+.sponsor-names span { padding: 0.45rem 0; border-bottom: 1px solid rgba(194,148,69,.18); }
+@media (min-width: 700px) { .sponsor-names { grid-template-columns: 1fr 1fr; } }
 .program-cards .card img.rounded { height: 190px; width: 100%; object-fit: cover; }
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: 1rem; top: 1rem; z-index: 99; background: #fff; padding: 0.6rem 1rem; border-radius: 8px; }
