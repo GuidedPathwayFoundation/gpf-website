@@ -1,0 +1,7 @@
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: *
+Allow: /
+
+Sitemap: https://theguidedpathwayfoundation.com/sitemap.xml
